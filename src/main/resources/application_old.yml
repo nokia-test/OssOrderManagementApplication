@@ -1,0 +1,243 @@
+# application.yml - Main Configuration
+server:
+  port: 8080
+  servlet:
+    context-path: /oss-order-management
+  compression:
+    enabled: true
+  http2:
+    enabled: true
+
+spring:
+  application:
+    name: oss-order-management-tool
+    version: 1.0.0
+
+  # Database Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/oss_order_management
+    username: ${DB_USERNAME:oss_user}
+    password: ${DB_PASSWORD:oss_password}
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      pool-name: OSSOrderManagementPool
+      maximum-pool-size: 20
+      minimum-idle: 5
+      idle-timeout: 300000
+      connection-timeout: 30000
+      leak-detection-threshold: 60000
+
+  # JPA/Hibernate Configuration
+  jpa:
+    hibernate:
+      ddl-auto: validate  # Use 'create-drop' for development, 'validate' for production
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+        use_sql_comments: true
+        jdbc:
+          batch_size: 20
+        order_inserts: true
+        order_updates: true
+        batch_versioned_data: true
+
+  # Liquibase for Database Migration
+  liquibase:
+    change-log: classpath:db/changelog/db.changelog-master.xml
+    enabled: true
+
+  # Security Configuration
+  security:
+    user:
+      name: admin
+      password: admin123
+      roles: ADMIN
+
+  # Cache Configuration
+  cache:
+    type: simple
+    cache-names:
+      - orders
+      - users
+      - orderStats
+      - dashboardStats
+
+  # Async Configuration
+  task:
+    execution:
+      pool:
+        core-size: 10
+        max-size: 50
+        queue-capacity: 100
+      thread-name-prefix: OSS-Task-
+
+# JWT Configuration
+jwt:
+  secret: ${JWT_SECRET:mySecretKey123456789abcdefghijklmnop}
+  expiration: 86400  # 24 hours
+  token-prefix: "Bearer "
+  header-string: "Authorization"
+
+# NSP Integration Configuration
+nsp:
+  base-url: ${NSP_BASE_URL:http://localhost:8081/nsp-api}
+  api-key: ${NSP_API_KEY:your-nsp-api-key}
+  timeout: 30000
+  retry:
+    max-attempts: 3
+    delay: 2000
+
+# Notification Configuration
+notification:
+  email:
+    enabled: true
+    smtp:
+      host: ${SMTP_HOST:smtp.gmail.com}
+      port: ${SMTP_PORT:587}
+      username: ${SMTP_USERNAME:your-email@gmail.com}
+      password: ${SMTP_PASSWORD:your-password}
+      auth: true
+      starttls:
+        enable: true
+    from: ${EMAIL_FROM:noreply@company.com}
+  sms:
+    enabled: false
+    provider: twilio
+    account-sid: ${TWILIO_ACCOUNT_SID:your-account-sid}
+    auth-token: ${TWILIO_AUTH_TOKEN:your-auth-token}
+    from-number: ${TWILIO_FROM_NUMBER:+1234567890}
+
+# HTTP Client Configuration
+http:
+  client:
+    timeout: 30000
+    max-connections: 100
+    max-connections-per-route: 20
+
+# Async Executor Configuration
+async:
+  executor:
+    core-pool-size: 10
+    max-pool-size: 50
+    queue-capacity: 100
+
+# Logging Configuration
+logging:
+  level:
+    com.oss.ordermanagement: DEBUG
+    org.springframework.security: DEBUG
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/oss-order-management.log
+
+# Management and Monitoring
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus,loggers
+  endpoint:
+    health:
+      show-details: always
+  health:
+    db:
+      enabled: true
+    disk-space:
+      enabled: true
+  metrics:
+    export:
+      prometheus:
+        enabled: true
+
+# Application Specific Configuration
+app:
+  order:
+    cleanup:
+      enabled: true
+      retention-days: 180
+      batch-size: 100
+    retry:
+      max-attempts: 3
+      delay-seconds: 30
+    export:
+      max-records: 10000
+      formats: csv,excel
+  scheduling:
+    enabled: true
+    check-interval: 60000  # 1 minute
+  audit:
+    enabled: true
+    retention-days: 365
+
+---
+# Development Profile
+spring:
+  config:
+    activate:
+      on-profile: dev
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+
+logging:
+  level:
+    com.oss.ordermanagement: DEBUG
+    org.springframework: DEBUG
+
+---
+# Production Profile
+spring:
+  config:
+    activate:
+      on-profile: prod
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+logging:
+  level:
+    com.oss.ordermanagement: INFO
+    org.springframework: WARN
+    org.hibernate: WARN
+  file:
+    name: /var/log/oss-order-management/application.log
+
+management:
+  endpoint:
+    health:
+      show-details: when-authorized
+
+---
+# Test Profile
+spring:
+  config:
+    activate:
+      on-profile: test
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  liquibase:
+    enabled: false
+
+logging:
+  level:
+    com.oss.ordermanagement: DEBUG

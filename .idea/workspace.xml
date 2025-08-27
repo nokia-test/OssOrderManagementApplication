@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a24d0c40-8585-4250-afdb-16eb3c9b8f8c" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/uiDesigner.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/com_old.zip" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/mvn_build_output.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/old_pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/OssOrderManagementApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/config/ApplicationConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/dto/ApiResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/repository/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/DashboardService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/ExportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/NSPIntegrationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/OrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/oss/ordermanagement/service/ScheduledService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/config/AsyncConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/config/JwtAuthenticationFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/config/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/config/SwaggerConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/controller/DashboardController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/controller/HealthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/controller/OrderController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/ApiResponseReceived.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/BulkRetryRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/BulkRetryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/CreateOrderRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/DashboardStats.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/NSPResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/OrderHistoryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/OrderResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/OrderSearchRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/PagedResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/ProvisioningTaskResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/RetryLogResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/dto/ServiceTypeStats.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/entity/AuditLog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/entity/Order.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/entity/ProvisioningTask.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/entity/RetryLog.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/exception/GlobalExceptionHandler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/exception/InvalidOrderStateException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/exception/NspApiException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/exception/OrderNotFoundException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/exception/ProvisioningException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/integration/NspApiClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/AuditLogRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/OrderRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/ProvisioningTaskRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/RetryLogRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/repository/specification/OrderSpecification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/scheduler/MaintenanceScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/scheduler/OrderScheduler.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/AuditService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/CreateProvisioningTaskRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/ExportService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/NSPIntegrationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/OrderHistoryResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/OrderMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/OrderService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/nokia/oss/ordermanagement/service/ProvisioningService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/application_old.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/db/migration/V1__initial_schema.sql" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="31o9IaTM1OG4OLBIm064UQKn3ho" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_directory_selection": "C:/Users/vivekapa/Documents/Project-Codes/OssOrderManagementApplication/src/main/java/com/nokia/oss/ordermanagement",
+    "last_opened_file_path": "C:/Users/vivekapa/Documents/Project-Codes/OssOrderManagementApplication/src/main/java/com/nokia/oss/ordermanagement/dto",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="com.nokia.oss.ordermanagement.service" />
+      <recent name="com.nokia.oss.ordermanagement.dto" />
+    </key>
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\vivekapa\Documents\Project-Codes\OssOrderManagementApplication\src\main\java\com\nokia\oss\ordermanagement\dto" />
+      <recent name="C:\Users\vivekapa\Documents\Project-Codes\OssOrderManagementApplication" />
+      <recent name="C:\Users\vivekapa\Documents\Project-Codes\OssOrderManagementApplication\src\main\resources" />
+      <recent name="C:\Users\vivekapa\Documents\Project-Codes\OssOrderManagementApplication\src\main\java\com\nokia\oss\ordermanagement\controller" />
+      <recent name="C:\Users\vivekapa\Documents\Project-Codes\OssOrderManagementApplication\src\main\java\com\nokia\oss\ordermanagement\entity" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.nokia.oss.ordermanagement.service" />
+      <recent name="com.nokia.oss.ordermanagement.scheduler" />
+      <recent name="com.nokia.oss.ordermanagement.config" />
+      <recent name="com.nokia.oss.ordermanagement.exception" />
+      <recent name="com.nokia.oss.ordermanagement.dto" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a24d0c40-8585-4250-afdb-16eb3c9b8f8c" name="Changes" comment="" />
+      <created>1756179480847</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1756179480847</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
